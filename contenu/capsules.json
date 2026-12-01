@@ -1,0 +1,86 @@
+[
+  {
+    "numero": 1,
+    "slug": "deux-mois-une-acceleration-sans-precedent",
+    "ancienne_url": "capsule-ia-1.html",
+    "titre": "Deux mois.",
+    "mot_cle": "Une accélération sans précédent.",
+    "mois": "Janvier-février 2026",
+    "date_publication": "2026-03-01",
+    "date_mise_a_jour": "2026-03-01",
+    "mise_a_jour_affichee": "1er mars 2026",
+    "description": "Veille IA de janvier et février 2026 : ChatGPT, publicité, Claude Opus 4.6, Gemini Enterprise, OpenClaw, Perplexity. Notre lecture sans filtre de deux mois d'accélération."
+  },
+  {
+    "numero": 2,
+    "slug": "la-guerre-des-ia-est-finie",
+    "ancienne_url": "capsule-ia-2.html",
+    "titre": "La guerre est finie.",
+    "mot_cle": "Maintenant, laquelle travaille pour vous ?",
+    "mois": "Mars 2026",
+    "date_publication": "2026-03",
+    "date_mise_a_jour": "2026-03",
+    "mise_a_jour_affichee": "mars 2026",
+    "description": "Mars 2026 : GPT-5.4, Claude Sonnet 4.6, Gemini dans Workspace, Mistral souverain. La course au meilleur modèle est terminée. Décryptage par Laëtitia Coloré, MIA Intelligence."
+  },
+  {
+    "numero": 3,
+    "slug": "claude-c-est-quoi-vraiment",
+    "ancienne_url": "capsule-ia-3.html",
+    "titre": "Claude, c'est quoi vraiment ?",
+    "mot_cle": "Le guide honnête pour les TPE",
+    "mois": "Mai 2026",
+    "date_publication": "2026-05-19",
+    "date_mise_a_jour": "2026-05-19",
+    "mise_a_jour_affichee": "19 mai 2026",
+    "description": "Projets, Artefacts, Mémoire, Connecteurs, Claude Design, Claude Code : le tour complet des fonctionnalités de Claude expliqué sans jargon pour les TPE, artisans et commerçants."
+  },
+  {
+    "numero": 4,
+    "slug": "claude-cowork-assistant-qui-agit",
+    "ancienne_url": "capsule-ia-4.html",
+    "titre": "Claude Cowork, mon assistant qui agit",
+    "mot_cle": "(et là où ça coince)",
+    "mois": "Juin 2026",
+    "date_publication": "2026-06-24",
+    "date_mise_a_jour": "2026-06-24",
+    "mise_a_jour_affichee": "24 juin 2026",
+    "description": "Ranger ses fichiers, organiser sa veille, planifier ses tâches : ce que Claude Cowork fait vraiment sur votre ordinateur, et les vrais pièges à connaître. Retour terrain honnête pour les TPE."
+  },
+  {
+    "numero": 5,
+    "slug": "facture-electronique-que-faire",
+    "ancienne_url": "capsule-ia-5.html",
+    "titre": "Facture électronique : c'est en vigueur.",
+    "mot_cle": "Que faire si vous n'êtes pas prêt ?",
+    "mois": "Septembre 2026",
+    "date_publication": "2026-09-04",
+    "date_mise_a_jour": "2026-09-04",
+    "mise_a_jour_affichee": "4 septembre 2026",
+    "description": "Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir leurs factures au format électronique. Ce qui change, quoi faire si vous n'êtes pas prêt, et ce que l'IA apporte vraiment."
+  },
+  {
+    "numero": 6,
+    "slug": "pourquoi-passer-a-l-ia-dans-sa-pme",
+    "ancienne_url": "capsule-ia-6.html",
+    "titre": "Pourquoi passer à l'IA…",
+    "mot_cle": "et pourquoi pas tout de suite",
+    "mois": "Octobre 2026",
+    "date_publication": "2026-10",
+    "date_mise_a_jour": "2026-11-25",
+    "mise_a_jour_affichee": "25 novembre 2026",
+    "description": "Passer à l'IA dans votre PME : 3 vraies raisons, 4 cas où il vaut mieux attendre et un test en 5 questions. Par Laëtitia Coloré, MIA Intelligence (Var)."
+  },
+  {
+    "numero": 7,
+    "slug": "passer-a-l-ia-sans-changer-d-outils",
+    "ancienne_url": "capsule-ia-7.html",
+    "titre": "Passer à l'IA",
+    "mot_cle": "sans changer d'outils",
+    "mois": "Novembre 2026",
+    "date_publication": "2026-11",
+    "date_mise_a_jour": "2026-11-25",
+    "mise_a_jour_affichee": "25 novembre 2026",
+    "description": "Utiliser l'IA dans votre PME sans changer de logiciel : relier vos outils, 3 exemples concrets et les points à vérifier. Par Laëtitia Coloré, MIA Intelligence (Var)."
+  }
+]
