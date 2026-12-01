@@ -1138,6 +1138,7 @@ def pages_legales():
     for chemin, fichier, titre, desc in [
         ("mentions-legales/", "mentions-legales", "Mentions légales", "Mentions légales du site mia-intelligence.com : éditeur, hébergement, propriété intellectuelle et données personnelles."),
         ("confidentialite/", "confidentialite", "Politique de confidentialité", "Politique de confidentialité de MIA Intelligence : données collectées, finalités, durées de conservation et droits."),
+        ("cgv/", "cgv", "Conditions générales de vente", "Conditions générales de vente de MIA Intelligence : devis, prix, paiement, formations, données personnelles et résiliation."),
         ("cookies/", "cookies", "Gestion des cookies", "Gestion des cookies sur le site mia-intelligence.com : cookies utilisés et moyens de les gérer."),
     ]:
         texte = (RACINE / "contenu" / "legal" / f"{fichier}.html").read_text(encoding="utf-8")
@@ -1145,16 +1146,6 @@ def pages_legales():
             .replace('<h1 class="surtitre">', '<h1 class="hero-titre">')
         corps += f'\n<div class="legal">\n{texte}\n</div>'
         page(chemin, f"{titre} | MIA Intelligence", desc, corps, priorite="0.2")
-    # CGV : texte à fournir par Laëtitia (voir compte rendu)
-    corps = hero_page("x", "x").replace('<p class="hero-titre">x</p>\n', "") \
-        .replace('<h1 class="surtitre">x</h1>', '<h1 class="hero-titre">Conditions générales de vente</h1>')
-    corps += f"""
-<div class="legal">
-<p>Nos conditions générales de vente sont en cours de mise à jour.</p>
-<p>Pour les recevoir, écrivez-nous à <a href="mailto:{EMAIL}">{EMAIL}</a> ou appelez-nous au <a href="tel:{TELEPHONE_LIEN}">{TELEPHONE}</a>.</p>
-</div>"""
-    page("cgv/", "Conditions générales de vente | MIA Intelligence",
-         "Conditions générales de vente de MIA Intelligence.", corps, indexable=False)
     # Page 404
     corps = hero_page("x", "x").replace('<p class="hero-titre">x</p>\n', "") \
         .replace('<h1 class="surtitre">x</h1>', '<h1 class="hero-titre">Cette page n\'existe pas.</h1>')

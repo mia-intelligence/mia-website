@@ -519,3 +519,6 @@ figcaption { font-size: 14px; color: var(--texte-2); margin-top: 12px; }
 .detail-test .piste { height: 6px; border-radius: 999px; background: var(--bord); overflow: hidden; margin-bottom: 14px; }
 .detail-test .piste span { display: block; height: 100%; background: var(--canard); border-radius: 999px; }
 @media (max-width: 640px) { .test .theme, .question-test { padding: 22px 20px; } }
+
+.legal .table-wrap { margin-bottom: 14px; }
+.legal .table-wrap tbody th { background: var(--casse); color: var(--nuit); width: 38%; }

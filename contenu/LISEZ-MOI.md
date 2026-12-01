@@ -19,4 +19,4 @@ Les pages du site sont générées par `outils/construire.py`. Ne modifiez pas l
 
 ## Textes légaux
 
-Dossier `contenu/legal/`. La page `/cgv/` attend le texte des conditions générales de vente.
+Dossier `contenu/legal/` (mentions légales, CGV, confidentialité, cookies).
