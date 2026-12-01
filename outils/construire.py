@@ -610,7 +610,7 @@ def page_accueil(capsules):
 <div class="carte"><p class="chiffre-etape" aria-hidden="true">3</p><h3 class="titre-3">La mise en place</h3><p class="prix-simple">Sur devis</p><p>Nous créons vos outils, les relions entre eux et formons vos équipes.</p></div>
 </div>
 <div class="encart-abonnement">
-<div><h3 class="titre-3">Mon IA, ma boîte</h3><p>Un an d'accompagnement pour installer l'IA dans votre entreprise et devenir autonome. Engagement de 12 mois.</p></div>
+<div><h3 class="titre-3">Mon IA, ma boîte</h3><p>Un an d'accompagnement pour installer l'IA dans votre entreprise et devenir autonome. Engagement de 12 mois.</p><p><a class="lien-fleche" href="/mon-ia-ma-boite/">Découvrir Mon IA, ma boîte →</a></p></div>
 <div class="cote"><p class="prix-abonnement">120 € par mois</p>{bouton_abonnement()}</div>
 </div>
 <p class="mention">{TVA}</p>
@@ -925,6 +925,7 @@ def page_formation():
 {bouton_abonnement()}
 </div>
 <p class="mention">Les agents et automatisations sur mesure font l'objet d'un devis séparé. {TVA}</p>
+<p style="margin-top:16px"><a class="lien-fleche" href="/mon-ia-ma-boite/">Découvrir Mon IA, ma boîte →</a></p>
 </div>
 </div>
 </section>
@@ -1169,7 +1170,7 @@ REDIRECTIONS = {
     "comment-ca-fonctionne.html": "/automatisation-applications-metier/",
     "je-maitrise.html": "/formation-ia-entreprise/",
     "formation-claude-mensuel.html": "/formation-ia-entreprise/",
-    "mon-claude-ma-boite.html": "/formation-ia-entreprise/#mon-ia-ma-boite",
+    "mon-claude-ma-boite.html": "/mon-ia-ma-boite/",
     "qui-suis-je.html": "/qui-sommes-nous/",
     "questions-frequentes.html": "/",
     "mentions-legales.html": "/mentions-legales/",
@@ -1211,7 +1212,6 @@ def fichiers_referencement(capsules):
     lignes = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, maj, prio in PAGES_SITEMAP:
         lignes.append(f"  <url><loc>{url}</loc><lastmod>{maj}</lastmod><priority>{prio}</priority></url>")
-    lignes.append(f"  <url><loc>{SITE}/aim/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>")
     lignes.append("</urlset>")
     (RACINE / "sitemap.xml").write_text("\n".join(lignes) + "\n", encoding="utf-8")
     (RACINE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
@@ -1247,7 +1247,7 @@ TVA non applicable, article 293 B du CGI.
 | Audit IA Business, plus de 30 salariés | Sur mesure | Sur devis |
 | Automatisation et applications métier (MIA Apps) | Selon le projet | Sur devis |
 | Formations IA | Selon la formation | Sur devis |
-| Mon IA, ma boîte (accompagnement) | Engagement de 12 mois | 120 € par mois |
+| Mon IA, ma boîte (accompagnement, {SITE}/mon-ia-ma-boite/) | Engagement de 12 mois | 120 € par mois |
 
 Formations finançables par votre OPCO via nos organismes partenaires certifiés Qualiopi.
 
@@ -1266,6 +1266,258 @@ Chaque mois, nous trions ce qui change vraiment pour votre entreprise.
     (RACINE / "llms.txt").write_text(typo_texte(llms), encoding="utf-8")
 
 
+# ------------------------------------------------------------ Mon IA, ma boîte
+FAQ_ABONNEMENT = [
+    ("Peut-on arrêter « Mon IA, ma boîte » ?", "L'engagement est de 12 mois. Vous pouvez résilier à l'échéance avec un préavis d'un mois ; sans résiliation, l'accompagnement est reconduit pour 12 mois."),
+    ("Combien coûte l'accompagnement ?", "120 € par mois, avec un engagement de 12 mois. TVA non applicable, article 293 B du CGI."),
+    ("Faut-il déjà utiliser l'IA ?", "Non. Les deux premiers mois servent à installer votre assistant IA et à prendre les premiers réflexes."),
+    ("Qui construit, concrètement ?", "Vous. Nous vous conseillons, nous vous montrons et nous corrigeons le tir, mais c'est vous qui créez vos projets et vos modèles : c'est la seule façon d'être autonome au bout des douze mois."),
+    ("Les automatisations sont-elles comprises ?", "Non. Les agents et automatisations sur mesure font l'objet d'un devis séparé."),
+]
+
+
+def page_abonnement():
+    etapes = [
+        ("Mois 1 et 2", "Installer", "Nous configurons votre assistant IA pour votre activité : compte, projets, instructions personnalisées et premiers réflexes au quotidien."),
+        ("Mois 3 et 4", "Mettre à plat", "Nous passons en revue vos tâches répétitives et vos documents types. Nous décidons avec vous ce que l'IA prend en charge et ce qui reste à vous."),
+        ("Mois 5 à 7", "Construire", "Vous créez vos modèles de travail : devis, réponses clients, publications, comptes rendus. Nous vous guidons, vous gardez la main."),
+        ("Mois 8 à 10", "Connecter", "L'IA entre dans vos outils du quotidien : agenda, messagerie, fichiers. Les premières routines tournent sans vous."),
+        ("Mois 11 et 12", "Devenir autonome", "Vous savez faire évoluer vos usages seul. Nous faisons le bilan de l'année et fixons la suite, avec ou sans nous."),
+    ]
+    parcours = "".join(
+        f'<li class="carte etape-parcours"><p class="quand">{q}</p><h3 class="titre-3">{t}</h3><p>{d}</p></li>'
+        for q, t, d in etapes)
+    publics = [
+        ("Dirigeants de TPE et de PME", "Vous portez tout : commercial, devis, organisation, communication. L'IA peut vous épauler sur chaque front, encore faut-il savoir comment lui demander."),
+        ("Artisans", "Votre valeur est sur le chantier ou à l'atelier, pas derrière un écran. Objectif : que l'IA vous libère de la paperasse et des écrits, sans vous compliquer la vie."),
+        ("Commerçants", "Vos journées se passent en boutique, au contact des clients. Objectif : que l'IA prépare vos réponses, vos publications et vos courriers pendant que vous servez."),
+    ]
+    cartes_publics = "".join(f'<div class="carte"><h3 class="titre-3">{t}</h3><p>{d}</p></div>' for t, d in publics)
+    conditions = [
+        ("Démarrage", "Un appel découverte gratuit de 30 minutes, ou un démarrage directement en ligne."),
+        ("Engagement", "12 mois : le temps d'installer de vraies habitudes et d'arriver à l'autonomie."),
+        ("Résiliation", "À l'échéance des 12 mois, avec un préavis d'un mois. Sans résiliation, l'accompagnement est reconduit pour 12 mois."),
+        ("Facturation", "120 € par mois, chaque mois. Pas de paiement annuel."),
+    ]
+    cartes_conditions = "".join(f'<div class="carte casse"><h3 class="titre-3">{t}</h3><p>{d}</p></div>' for t, d in conditions)
+    corps = hero_page("Accompagnement IA sur 12 mois pour TPE et PME",
+                      f"Mon IA, ma boîte : {kw('un an pour devenir autonome.')}",
+                      "Un accompagnement de 12 mois pour installer l'IA dans votre entreprise. C'est vous qui construisez, avec nos conseils à chaque étape.",
+                      fond="fin-de-journee", mascottes=("chouette", "renard"),
+                      suite='<div class="groupe-btn">' + bouton_abonnement("btn btn-plein")
+                      + rdv("Réserver un appel de 30 minutes", "btn btn-contour", "Haut de page Mon IA, ma boîte") + "</div>")
+    corps += f"""
+<section class="section serre">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Vous vous reconnaissez ?</p>
+<h2 class="titre">Utiliser l'IA, oui. {kw("Bien l'utiliser, c'est autre chose.")}</h2>
+</div>
+{constats(["Vous utilisez l'IA, sans savoir si vous l'utilisez bien.", "Vous n'avez personne à qui poser vos questions.", "Les nouveautés sortent vite, et les tutoriels ne parlent jamais de votre métier.", "Autour de vous, personne ne pratique vraiment."])}
+</div>
+</section>
+
+<section class="section blanc">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Pour qui ?</p>
+<h2 class="titre">Pensé pour ceux qui {kw("font tourner leur boîte.")}</h2>
+</div>
+<div class="grille g-3 casse-fond">{cartes_publics}</div>
+<p class="mention">Pas besoin d'avoir déjà travaillé avec MIA.</p>
+</div>
+</section>
+
+<section class="section" id="parcours">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Le parcours</p>
+<h2 class="titre">Combien de temps dure {kw("l'accompagnement ?")}</h2>
+<p class="intro">Douze mois, découpés en cinq étapes. Chaque étape s'appuie sur la précédente, pour que l'IA devienne un vrai outil de travail et pas un gadget de plus.</p>
+</div>
+<ol class="grille g-3 parcours-cartes">{parcours}</ol>
+</div>
+</section>
+
+<section class="section blanc">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Le contenu</p>
+<h2 class="titre">Ce qui est compris, {kw("et ce qui ne l'est pas.")}</h2>
+</div>
+<div class="grille g-2">
+<div class="carte carte-nuit"><h3 class="titre-3">Compris chaque mois</h3>
+<ul class="liste-points" style="margin-top:16px">
+<li>Une visio d'une heure par mois : bilan, nouveautés, cas pratiques, objectif du mois suivant</li>
+<li>Une messagerie, avec une réponse sous 48 heures</li>
+<li>Un suivi dans la durée : rien ne se perd d'un mois sur l'autre</li>
+</ul>
+<p class="petit">La messagerie n'est pas un service d'urgence : c'est un fil de questions et de réponses, au rythme de votre activité.</p></div>
+<div class="carte casse"><h3 class="titre-3">Non compris</h3>
+<ul class="liste-points" style="margin-top:16px">
+<li>Les agents et automatisations sur mesure font l'objet d'un devis séparé.</li>
+<li>Une formation structurée avec support pédagogique : voir <a href="/formation-ia-entreprise/#formations">nos formations</a>.</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="section serre">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Quel outil ?</p>
+<h2 class="titre">Avec l'outil {kw("que vous utilisez déjà.")}</h2>
+<p class="intro">Nous utilisons Claude au quotidien. L'accompagnement se fait aussi avec ChatGPT, Mistral, Gemini ou un autre outil : nous en parlons lors de l'appel découverte.</p>
+</div>
+</div>
+</section>
+
+<section class="section blanc" id="conditions">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Comment ça marche</p>
+<h2 class="titre">Des conditions {kw("simples et claires.")}</h2>
+</div>
+<div class="grille g-4">{cartes_conditions}</div>
+<div class="encart-abonnement">
+<div><h3 class="titre-3">Mon IA, ma boîte</h3><p>Un an d'accompagnement pour installer l'IA dans votre entreprise et devenir autonome. Engagement de 12 mois.</p></div>
+<div class="cote"><p class="prix-abonnement">120 € par mois</p>{bouton_abonnement()}</div>
+</div>
+<p class="mention">Les agents et automatisations sur mesure font l'objet d'un devis séparé. {TVA}</p>
+</div>
+</section>
+
+<section class="section">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Questions fréquentes</p>
+<h2 class="titre">Vos questions {kw("sur l'accompagnement.")}</h2>
+</div>
+{bloc_faq(FAQ_ABONNEMENT)}
+</div>
+</section>
+{appel_final(f"Envie d'en parler d'abord ? {kw('Parlons-en.')}", "Trente minutes, gratuites et sans engagement.")}"""
+    page("mon-ia-ma-boite/", "Mon IA, ma boîte : accompagnement IA sur 12 mois pour TPE et PME | MIA Intelligence",
+         "Mon IA, ma boîte : un accompagnement de 12 mois pour installer l'IA dans votre entreprise et devenir autonome. Une visio par mois, une messagerie, 120 € par mois.",
+         corps, ld=[jsonld_faq(FAQ_ABONNEMENT)], og_image="heros/fin-de-journee.jpg", priorite="0.8", abonnement=True)
+
+
+# ------------------------------------------------------------------ page AIM
+VIDEO_AIM = "FYEPJSXx-KE"
+FAQ_AIM = [
+    ("Peut-on revoir le workshop ?", "Oui. Le workshop a eu lieu le 25 septembre 2026 à l'AIM Marseille, à l'Orange Vélodrome. La vidéo complète est en haut de cette page."),
+    ("À qui s'adressait ce workshop ?", "Aux commerçants, artisans et dirigeants de TPE qui se demandent si l'IA peut leur servir à autre chose qu'à écrire des posts, et à tous ceux qui les accompagnent : experts-comptables, chambres consulaires, collectivités, réseaux d'entreprises."),
+    ("Faut-il s'y connaître en informatique pour suivre ?", "Non. Il n'y a rien à installer, rien à comprendre techniquement, et un seul mot de jargon dans les quarante minutes. Si vous tenez un commerce, vous suivrez la vidéo sans difficulté."),
+    ("Je n'ai pas pu venir le 25. Ai-je tout raté ?", "Non. La vidéo est en haut de cette page. Vous pouvez aussi laisser votre adresse un peu plus haut pour recevoir le récap complet, avec ce qui a été montré sur scène et les chiffres."),
+]
+
+
+def page_aim():
+    points = [
+        "Aucune slide. Aucune démo enregistrée. Ce qui s'affichait à l'écran s'est construit devant la salle, pendant que je parlais.",
+        "Une seule journée de commerce, du matin à la fermeture. Ce sont les moments les plus banals qui coûtent le plus cher.",
+        "À deux reprises, c'est la salle qui a décidé de la suite. Depuis son siège, sans monter sur scène.",
+        "Une chose s'est passée hors de l'écran. Dans ma poche. Vous comprendrez en regardant la vidéo.",
+        "Et une dernière phrase, à la toute fin, que je ne peux pas écrire ici.",
+    ]
+    cartes = "".join(f'<li class="carte"><p class="chiffre-etape" aria-hidden="true">{i}</p><p>{t}</p></li>' for i, t in enumerate(points, 1))
+    corps = hero_page("Workshop IA · AIM Marseille 2026 · Orange Vélodrome",
+                      f"Le Commerce {kw('de Demain')}",
+                      "Une commerçante seule dans sa boutique. Une journée entière, de l'ouverture à la fermeture. Et l'intelligence artificielle au travail à côté d'elle, en direct, sans rien d'enregistré.",
+                      fond="atelier", mascottes=("chouette", "renard"),
+                      suite='<p class="article-meta">Vendredi 25 septembre 2026, 14 h · Workshop de 40 minutes · Par Laëtitia Coloré, fondatrice de MIA Intelligence</p>'
+                      '<div class="groupe-btn" style="margin-top:28px"><a class="btn btn-plein" href="#video">Voir la vidéo</a>'
+                      '<a class="btn btn-contour" href="#recevoir-le-recap">Recevoir le récap</a></div>')
+    corps += f"""
+<section class="section" id="video">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">La vidéo</p>
+<h2 class="titre">Revoir {kw("le workshop.")}</h2>
+<p class="intro">Je n'ai pas montré l'IA qui fait joli. J'ai montré l'IA qui fait gagner de l'argent à une commerçante seule dans sa boutique. Quarante minutes, une seule journée de travail déroulée du matin au soir, et des chiffres que vous pouvez vérifier.</p>
+</div>
+<div class="lecteur"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO_AIM}" title="{attr("Le Commerce de Demain, workshop IA à l'AIM Marseille 2026")}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p style="margin-top:16px"><a class="lien-fleche" href="https://youtu.be/{VIDEO_AIM}" target="_blank" rel="noopener">Voir la vidéo sur YouTube →</a></p>
+</div>
+</section>
+
+<section class="section blanc">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Le rendez-vous</p>
+<h2 class="titre">L'AIM Marseille, {kw("à l'Orange Vélodrome.")}</h2>
+<p class="intro">L'AIM (Artificial Intelligence Marseille) est revenue pour sa quatrième édition les 24 et 25 septembre 2026 à l'Orange Vélodrome. Deux jours consacrés au basculement des entreprises et des économies vers l'intelligence artificielle, avec des keynotes données depuis la pelouse du stade.</p>
+<p class="intro" style="margin-top:16px">Mon workshop, « Le Commerce de Demain », a eu lieu le vendredi 25 septembre à 14 h et a duré quarante minutes. Il s'adressait aux commerçants, aux artisans, aux dirigeants de TPE, et à tous ceux qui les accompagnent.</p>
+</div>
+<p style="margin-top:20px"><a class="lien-fleche" href="https://aim-marseille.com/fr" target="_blank" rel="noopener">Le site de l'AIM 2026 →</a></p>
+</div>
+</section>
+
+<section class="section">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Sur scène</p>
+<h2 class="titre">Ce qui s'est passé {kw("sur scène.")}</h2>
+<p class="intro">Le reste est dans la vidéo.</p>
+</div>
+<ol class="grille g-3" style="list-style:none">{cartes}</ol>
+</div>
+</section>
+
+<section class="section sombre" id="recevoir-le-recap">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Le récap</p>
+<h2 class="titre">Vous n'avez pas pu venir ? {kw("Recevez le récap.")}</h2>
+<p class="intro">Laissez votre adresse : vous recevrez le récap complet du workshop, avec ce qui a été montré, les chiffres, et ce que ça donne dans votre métier.</p>
+</div>
+<form class="recap" id="recap-form"
+ data-merci="{attr("C'est noté. Le récap part sur votre adresse. À très vite.")}"
+ data-erreur="{attr("L'envoi n'a pas abouti. Écrivez-nous à " + EMAIL + ", nous vous envoyons le récap.")}">
+<div class="champ"><label for="recap-email">Votre adresse e-mail</label><input type="email" id="recap-email" required autocomplete="email"></div>
+<label class="champ-case"><input type="checkbox" id="recap-consent" required><span>J'accepte que MIA Intelligence conserve mon adresse e-mail pour m'envoyer le récap du workshop et me recontacter à ce sujet. Vos données ne sont jamais transmises à des tiers et vous pouvez demander leur suppression à tout moment en écrivant à {EMAIL}.</span></label>
+<div class="groupe-btn">
+<button type="submit" class="btn btn-plein" id="recap-submit">Recevoir le récap</button>
+{rdv("Réserver un appel de 30 minutes", "btn btn-contour", "Page AIM")}
+</div>
+<p id="recap-message" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
+<section class="section blanc">
+<div class="contenu">
+<div class="entete-section">
+<p class="surtitre">Questions fréquentes</p>
+<h2 class="titre">Vos questions {kw("sur le workshop.")}</h2>
+</div>
+{bloc_faq(FAQ_AIM)}
+</div>
+</section>
+{appel_final(f"Et dans votre commerce ? {kw('Parlons-en.')}", "Trente minutes, gratuites et sans engagement.")}"""
+    evenement = {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Le Commerce de Demain — workshop IA",
+        "startDate": "2026-09-25T14:00+02:00",
+        "endDate": "2026-09-25T14:40+02:00",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "description": typo_texte("Workshop de 40 minutes à l'AIM Marseille : une journée de commerce déroulée du matin au soir, avec l'intelligence artificielle au travail en direct. Sans slide, sans démo enregistrée, et deux moments où la salle a décidé de la suite."),
+        "location": {"@type": "Place", "name": "Orange Vélodrome", "address": {
+            "@type": "PostalAddress", "streetAddress": "3 boulevard Michelet", "addressLocality": "Marseille",
+            "postalCode": "13008", "addressCountry": "FR"}},
+        "superEvent": {"@type": "Event", "name": "AIM — Artificial Intelligence Marseille 2026",
+                       "startDate": "2026-09-24", "endDate": "2026-09-25", "url": "https://aim-marseille.com/fr"},
+        "performer": {"@type": "Person", "name": "Laëtitia Coloré",
+                      "jobTitle": "Fondatrice de MIA Intelligence, Activatrice France Num", "sameAs": LINKEDIN},
+        "organizer": {"@id": SITE + "/#organisation"},
+    }
+    page("aim/", "Le Commerce de Demain : workshop IA à l'AIM Marseille 2026 | MIA Intelligence",
+         "Workshop « Le Commerce de Demain » à l'AIM Marseille, le 25 septembre 2026 : une journée de commerce, l'IA au travail en direct, sans slide ni démo enregistrée. La vidéo est en ligne.",
+         corps, ld=[evenement, jsonld_faq(FAQ_AIM)], og_image="heros/atelier.jpg", priorite="0.6",
+         scripts='\n<script src="/assets/js/aim.js" defer></script>')
+
+
 def main():
     capsules = charger_capsules()
     page_accueil(capsules)
@@ -1276,6 +1528,8 @@ def main():
     pages_capsules(capsules)
     page_contact()
     page_test()
+    page_abonnement()
+    page_aim()
     pages_legales()
     table = redirections(capsules)
     fichiers_referencement(capsules)
