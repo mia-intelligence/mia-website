@@ -1406,7 +1406,7 @@ def page_abonnement():
 
 
 # ------------------------------------------------------------------ page AIM
-VIDEO_AIM = "FYEPJSXx-KE"
+VIDEO_AIM = "_AEYqUq5ZZY"
 FAQ_AIM = [
     ("Peut-on revoir le workshop ?", "Oui. Le workshop a eu lieu le 25 septembre 2026 à l'AIM Marseille, à l'Orange Vélodrome. La vidéo complète est en haut de cette page."),
     ("À qui s'adressait ce workshop ?", "Aux commerçants, artisans et dirigeants de TPE qui se demandent si l'IA peut leur servir à autre chose qu'à écrire des posts, et à tous ceux qui les accompagnent : experts-comptables, chambres consulaires, collectivités, réseaux d'entreprises."),
