@@ -1211,7 +1211,7 @@ def fichiers_referencement(capsules):
     lignes = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, maj, prio in PAGES_SITEMAP:
         lignes.append(f"  <url><loc>{url}</loc><lastmod>{maj}</lastmod><priority>{prio}</priority></url>")
-    lignes.append(f"  <url><loc>{SITE}/aim/</loc><lastmod>2026-10-06</lastmod><priority>0.5</priority></url>")
+    lignes.append(f"  <url><loc>{SITE}/aim/</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>")
     lignes.append("</urlset>")
     (RACINE / "sitemap.xml").write_text("\n".join(lignes) + "\n", encoding="utf-8")
     (RACINE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
