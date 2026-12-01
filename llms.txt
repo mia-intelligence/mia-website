@@ -1,86 +1,52 @@
-# MIA — Médiation Intelligence Appliquée
+# MIA Intelligence
 
-> Consultante et formatrice en IA pour les TPE, artisans et commerçants. Saint-Maximin-la-Sainte-Baume, Var (région PACA), France.
+> MIA Intelligence aide les PME et TPE de Provence à relier leurs outils, automatiser leurs tâches et former leurs équipes à l’IA. Saint-Maximin-la-Sainte-Baume, Var, France.
 
 ## Qui
 
-- Fondatrice : Laëtitia Coloré, plus de 20 ans d'expérience en marketing et communication, spécialisée en intelligence artificielle depuis 2025.
-- Entreprise individuelle. Elle travaille seule.
-- Site : https://mia-intelligence.com
-- Contact : contact@mia-intelligence.com · 06 17 81 33 05
-- LinkedIn : https://www.linkedin.com/in/laetitia-colore/
+- MIA Intelligence est le nom commercial de Laëtitia Coloré, entreprise individuelle.
+- Laëtitia Coloré, fondatrice, coordonne chaque projet : 15 ans d’entrepreneuriat, plus de 300 personnes formées.
+- Laëtitia Coloré est Activatrice France Num : https://www.francenum.gouv.fr/activateurs/mia-mediation-intelligence-appliquee
+- Site : https://mia-intelligence.com
+- Contact : contact@mia-intelligence.com · 06 17 81 33 05
+- LinkedIn : https://www.linkedin.com/in/laetitia-colore/
 
-## Quoi
+## La méthode MIA CAM
 
-MIA aide les petites entreprises à utiliser l'intelligence artificielle dans leur stratégie, leur communication et leur organisation : audit de l'activité, accompagnement sur 12 mois, formations, automatisations et applications métier sur mesure. Les clients restent propriétaires de leurs données et de leurs accès. Parcours d'entrée : test gratuit en ligne « Êtes-vous prêt pour l'IA ? » (18 questions, un score, un test et non une analyse), puis appel découverte gratuit de 30 minutes, puis Audit IA Business pour le compte rendu complet.
-
-## Pour qui
-
-TPE (moins de 10 salariés), artisans et commerçants. L'Audit IA Business existe aussi en version PME (10 à 249 salariés).
-
-## Où
-
-- Siège : Saint-Maximin-la-Sainte-Baume, 83470, Var.
-- Présentiel : Haut-Var et Centre-Var (Brignoles, Barjols, Rians, Tourves, Pourrières, Nans-les-Pins, Saint-Zacharie, Cotignac, Salernes, Aups, Draguignan), ainsi que Pertuis, Peyrolles-en-Provence, Aix-en-Provence, Aubagne, Marseille et Toulon.
-- Visio : partout en France, avec le même contenu.
+- Comprendre : nous observons votre façon de travailler, repérons les pertes de temps et choisissons avec vous par quoi commencer. https://mia-intelligence.com/audit-ia-pme/
+- Automatiser : nous créons vos applications, relions vos outils entre eux et automatisons les tâches qui le méritent. https://mia-intelligence.com/automatisation-applications-metier/
+- Maîtriser : nous formons vos équipes pour qu’elles utilisent leurs outils avec confiance, et vous pilotez avec les bons chiffres. https://mia-intelligence.com/formation-ia-entreprise/
 
 ## Offres et prix
 
-TVA non applicable, article 293 B du CGI. Aucun paiement n'est demandé à la réservation d'un audit. Pas de paiement annuel.
+TVA non applicable, article 293 B du CGI.
 
 | Offre | Durée | Prix |
 | --- | --- | --- |
-| Test gratuit en ligne « Êtes-vous prêt pour l'IA ? » (18 questions) | 5 min | Gratuit |
-| Appel découverte | 30 min | Gratuit |
-| Audit IA Business TPE (moins de 10 salariés) | 2 h 30 + synthèse sous 48 h + restitution de 30 à 45 min | 350 € |
-| Audit IA Business PME (10 à 249 salariés) | 1 journée (7 h) + synthèse + restitution | 850 € |
-| Stratégie réseaux sociaux | 6 h | 690 € |
-| Automatisation Communication | Sur devis | Entre 800 € et 1 300 € selon le périmètre |
-| Automatisation Administration | Sur devis | Entre 800 € et 1 300 € selon le périmètre |
-| Automatisation Relation Client | Sur devis | Entre 800 € et 1 300 € selon le périmètre |
-| Dashboard KPI | Sur devis | Entre 800 € et 1 300 € selon le périmètre |
-| MIA Apps (application métier sur mesure) | Sur devis | Sur devis, après cadrage |
-| Initiation à l'IA | 2 h | 120 € en visio, 180 € en présentiel + frais de déplacement |
-| Formations en groupe (catalogue, 4 journées) | 7 h par journée | 150 € par personne et par jour |
-| Formation individuelle | À l'heure | 120 € de l'heure |
-| Mon IA, ma boîte | 12 mois | 120 € par mois |
+| Appel découverte | 30 minutes | Gratuit |
+| Audit IA Business, moins de 10 salariés | 4 h | 350 € |
+| Audit IA Business, 10 à 30 salariés | 1 journée | 850 € |
+| Audit IA Business, plus de 30 salariés | Sur mesure | Sur devis |
+| Automatisation et applications métier (MIA Apps) | Selon le projet | Sur devis |
+| Formations IA | Selon la formation | Sur devis |
+| Mon IA, ma boîte (accompagnement, https://mia-intelligence.com/mon-ia-ma-boite/) | Engagement de 12 mois | 120 € par mois |
 
-### Mon IA, ma boîte
+Formations finançables par votre OPCO via nos organismes partenaires certifiés Qualiopi.
 
-Accompagnement sur 12 mois, engagement de 12 mois écrit au devis. Une visio d'une heure par mois et une disponibilité par messagerie avec réponse sous 48 heures. Cinq étapes : Installer (mois 1 et 2), Mettre à plat (mois 3 et 4), Construire (mois 5 à 7), Connecter (mois 8 à 10), Devenir autonome (mois 11 et 12). Le client construit lui-même, avec les conseils de Laëtitia Coloré. Résiliable à l'échéance avec un préavis d'un mois ; à défaut, reconduit pour 12 mois. La version appliquée à Claude s'appelle « Mon Claude, ma boîte » ; le même accompagnement existe pour ChatGPT, Mistral, Gemini et d'autres outils.
+## Où
 
-### Formations en groupe (4 journées, 6 à 12 participants)
+Nous nous déplaçons chez vous dans le Var, le Pays d’Aix et la région marseillaise. Partout ailleurs, nous travaillons en visio.
 
-1. Communiquer efficacement pour être visible et compris
-2. Structurer sa communication et gagner du temps avec les outils digitaux et l'IA
-3. Piloter sa communication et son marketing comme un dirigeant
-4. Automatiser et piloter son activité avec l'IA
+Saint-Maximin-la-Sainte-Baume · Brignoles · Barjols · Rians · Tourves · Pourrières · Nans-les-Pins · Saint-Zacharie · Cotignac · Salernes · Aups · Draguignan · Pertuis · Peyrolles-en-Provence · Aix-en-Provence · Aubagne · Marseille · Toulon
 
-Le participant commence à son niveau, validé par un test d'entrée. Formations finançables par votre OPCO via nos organismes partenaires certifiés Qualiopi. Déclaration d'activité enregistrée sous le numéro 93830896883 auprès du préfet de région Provence-Alpes-Côte d'Azur. Cet enregistrement ne vaut pas agrément de l'État.
+## La Capsule IA
 
-### MIA Apps
+Chaque mois, nous trions ce qui change vraiment pour votre entreprise.
 
-Application métier construite à partir de modules (commerce, facturation, suivi de chantier, stock), adaptée au corps de métier du client et intégrée à ses outils existants.
-
-## Pages principales
-
-- Accueil : https://mia-intelligence.com/
-- Qui suis-je : https://mia-intelligence.com/qui-suis-je.html
-- Je comprends (audits) : https://mia-intelligence.com/je-comprends.html
-- J'automatise (automatisations, MIA Apps) : https://mia-intelligence.com/j-automatise.html
-- Je maîtrise (formations) : https://mia-intelligence.com/je-maitrise.html
-- Mon Claude, ma boîte : https://mia-intelligence.com/mon-claude-ma-boite.html
-- Initiation à l'IA : https://mia-intelligence.com/formation-claude-mensuel.html
-- Questions fréquentes : https://mia-intelligence.com/questions-frequentes.html
-- Diagnostic gratuit « Mon entreprise est-elle prête pour l'IA ? » : https://mia-intelligence.com/diagnostic.html
-- Comment c'est construit : https://mia-intelligence.com/comment-ca-fonctionne.html
-- Capsule IA (veille mensuelle), n°7 — Passer à l'IA sans changer d'outils : https://mia-intelligence.com/capsule-ia-7.html
-- Capsule IA n°6 — Pourquoi passer à l'IA… et pourquoi pas tout de suite : https://mia-intelligence.com/capsule-ia-6.html
-- Capsule IA n°5 — Facture électronique : c'est en vigueur. Que faire si vous n'êtes pas prêt ? : https://mia-intelligence.com/capsule-ia-5.html
-
-## Prendre contact
-
-- Appel découverte de 30 min : https://calendar.app.google/S4BXzZDGD834A9uy6
-- Réserver un Audit IA Business : https://calendar.app.google/AxR7LXX2EUcbA9YY6
-- Démarrer Mon IA, ma boîte : https://checkout.revolut.com/subscription/3236be64-fe89-46ec-a23b-ba8fb6be8c1f
-- Laisser un message : https://airtable.com/appgdkmjo0vWIVZYH/pagKnwjhUbcF061uf/form
+- [Capsule n° 7 — Passer à l’IA sans changer d’outils](https://mia-intelligence.com/capsule-ia/passer-a-l-ia-sans-changer-d-outils/) (Novembre 2026)
+- [Capsule n° 6 — Pourquoi passer à l’IA… et pourquoi pas tout de suite](https://mia-intelligence.com/capsule-ia/pourquoi-passer-a-l-ia-dans-sa-pme/) (Octobre 2026)
+- [Capsule n° 5 — Facture électronique : c’est en vigueur. Que faire si vous n’êtes pas prêt ?](https://mia-intelligence.com/capsule-ia/facture-electronique-que-faire/) (Septembre 2026)
+- [Capsule n° 4 — Claude Cowork, mon assistant qui agit (et là où ça coince)](https://mia-intelligence.com/capsule-ia/claude-cowork-assistant-qui-agit/) (Juin 2026)
+- [Capsule n° 3 — Claude, c’est quoi vraiment ? Le guide honnête pour les TPE](https://mia-intelligence.com/capsule-ia/claude-c-est-quoi-vraiment/) (Mai 2026)
+- [Capsule n° 2 — La guerre est finie. Maintenant, laquelle travaille pour vous ?](https://mia-intelligence.com/capsule-ia/la-guerre-des-ia-est-finie/) (Mars 2026)
+- [Capsule n° 1 — Deux mois. Une accélération sans précédent.](https://mia-intelligence.com/capsule-ia/deux-mois-une-acceleration-sans-precedent/) (Janvier-février 2026)

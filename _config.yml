@@ -1,0 +1,5 @@
+# Les dossiers de travail ne sont pas publiés sur le site.
+exclude:
+  - outils
+  - contenu
+  - README.md
