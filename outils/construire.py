@@ -246,6 +246,7 @@ def page(chemin, titre, description, corps, *, ld=(), og_image="logo/partage-mia
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/assets/{og_image}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/logo/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1195,6 +1196,8 @@ def redirections(capsules):
 <title>Cette page a changé d’adresse | MIA Intelligence</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="{canonique}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
 <meta http-equiv="refresh" content="0; url={absolue}">
 <script>window.location.replace("{absolue}");</script>
 </head>
