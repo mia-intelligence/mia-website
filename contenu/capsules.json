@@ -9,7 +9,10 @@
     "date_publication": "2026-03-01",
     "date_mise_a_jour": "2026-03-01",
     "mise_a_jour_affichee": "1er mars 2026",
-    "description": "Veille IA de janvier et février 2026 : ChatGPT, publicité, Claude Opus 4.6, Gemini Enterprise, OpenClaw, Perplexity. Notre lecture sans filtre de deux mois d'accélération."
+    "description": "Veille IA de janvier et février 2026 : ChatGPT, publicité, Claude Opus 4.6, Gemini Enterprise, OpenClaw, Perplexity. Notre lecture sans filtre de deux mois d'accélération.",
+    "image": "capsules/capsule-1",
+    "image_alt": "Illustration en bande dessinée : deux mois, une accélération sans précédent, janvier et février 2026",
+    "image_hauteur": 675
   },
   {
     "numero": 2,
@@ -21,7 +24,10 @@
     "date_publication": "2026-03",
     "date_mise_a_jour": "2026-03",
     "mise_a_jour_affichee": "mars 2026",
-    "description": "Mars 2026 : GPT-5.4, Claude Sonnet 4.6, Gemini dans Workspace, Mistral souverain. La course au meilleur modèle est terminée. Décryptage par Laëtitia Coloré, MIA Intelligence."
+    "description": "Mars 2026 : GPT-5.4, Claude Sonnet 4.6, Gemini dans Workspace, Mistral souverain. La course au meilleur modèle est terminée. Décryptage par Laëtitia Coloré, MIA Intelligence.",
+    "image": "capsules/capsule-2",
+    "image_alt": "Illustration : trois robots devant un miroir, pour la collaboration, la solution et la souveraineté",
+    "image_hauteur": 655
   },
   {
     "numero": 3,
@@ -45,7 +51,10 @@
     "date_publication": "2026-06-24",
     "date_mise_a_jour": "2026-06-24",
     "mise_a_jour_affichee": "24 juin 2026",
-    "description": "Ranger ses fichiers, organiser sa veille, planifier ses tâches : ce que Claude Cowork fait vraiment sur votre ordinateur, et les vrais pièges à connaître. Retour terrain honnête pour les TPE."
+    "description": "Ranger ses fichiers, organiser sa veille, planifier ses tâches : ce que Claude Cowork fait vraiment sur votre ordinateur, et les vrais pièges à connaître. Retour terrain honnête pour les TPE.",
+    "image": "capsules/capsule-4",
+    "image_alt": "Illustration de la Capsule IA n° 4 : Claude Cowork, mon assistant qui agit",
+    "image_hauteur": 500
   },
   {
     "numero": 5,
@@ -57,7 +66,10 @@
     "date_publication": "2026-09-04",
     "date_mise_a_jour": "2026-09-04",
     "mise_a_jour_affichee": "4 septembre 2026",
-    "description": "Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir leurs factures au format électronique. Ce qui change, quoi faire si vous n'êtes pas prêt, et ce que l'IA apporte vraiment."
+    "description": "Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir leurs factures au format électronique. Ce qui change, quoi faire si vous n'êtes pas prêt, et ce que l'IA apporte vraiment.",
+    "image": "capsules/capsule-5",
+    "image_alt": "Illustration de la Capsule IA n° 5 : la facture électronique obligatoire depuis le 1er septembre 2026",
+    "image_hauteur": 500
   },
   {
     "numero": 6,
@@ -69,7 +81,10 @@
     "date_publication": "2026-10",
     "date_mise_a_jour": "2026-11-25",
     "mise_a_jour_affichee": "25 novembre 2026",
-    "description": "Passer à l'IA dans votre PME : 3 vraies raisons, 4 cas où il vaut mieux attendre et un test en 5 questions. Par Laëtitia Coloré, MIA Intelligence (Var)."
+    "description": "Passer à l'IA dans votre PME : 3 vraies raisons, 4 cas où il vaut mieux attendre et un test en 5 questions. Par Laëtitia Coloré, MIA Intelligence (Var).",
+    "image": "capsules/capsule-6",
+    "image_alt": "Illustration : un dirigeant de PME coche une liste de questions à son bureau, entouré de petits robots.",
+    "image_hauteur": 500
   },
   {
     "numero": 7,
@@ -81,6 +96,9 @@
     "date_publication": "2026-11",
     "date_mise_a_jour": "2026-11-25",
     "mise_a_jour_affichee": "25 novembre 2026",
-    "description": "Utiliser l'IA dans votre PME sans changer de logiciel : relier vos outils, 3 exemples concrets et les points à vérifier. Par Laëtitia Coloré, MIA Intelligence (Var)."
+    "description": "Utiliser l'IA dans votre PME sans changer de logiciel : relier vos outils, 3 exemples concrets et les points à vérifier. Par Laëtitia Coloré, MIA Intelligence (Var).",
+    "image": "capsules/capsule-7",
+    "image_alt": "Illustration : une dirigeante de PME relie ses outils habituels (e-mails, agenda, tableur, factures) grâce à de petits robots et garde le fil central en main.",
+    "image_hauteur": 500
   }
 ]

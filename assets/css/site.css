@@ -428,6 +428,7 @@ figcaption { font-size: 14px; color: var(--texte-2); margin-top: 12px; }
 .financement .intro { color: var(--nuit); font-weight: 500; }
 
 /* ---------- Adaptation aux petits écrans ---------- */
+@media (max-width: 1300px) { .pied .droite { align-items: flex-start; } }
 @media (max-width: 1080px) {
   .g-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .deux-colonnes { grid-template-columns: 1fr; gap: 36px; }
@@ -487,3 +488,34 @@ figcaption { font-size: 14px; color: var(--texte-2); margin-top: 12px; }
   .pied .droite { align-items: flex-start; }
   .fenetre .interieur { padding: 26px 22px; }
 }
+
+/* ---------- Illustration des capsules ---------- */
+.illustration { border-radius: 16px; overflow: hidden; border: 1px solid var(--bord); }
+.illustration img { width: 100%; height: auto; }
+
+/* ---------- Test gratuit ---------- */
+.test { max-width: 920px; }
+.test .chiffres .source { display: block; font-size: 13px; color: var(--texte-2); margin-top: 6px; }
+.progression p { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: var(--texte-2); margin-bottom: 8px; }
+.progression .piste { height: 8px; border-radius: 999px; background: var(--bord); overflow: hidden; }
+.progression .avance { height: 100%; width: 0; background: var(--canard); border-radius: 999px; transition: width .3s ease; }
+.test .theme { display: flex; gap: 22px; align-items: center; background: var(--nuit); color: var(--blanc); border-radius: 16px; padding: 26px 30px; margin: 28px 0 20px; }
+.test .theme .numero { font-family: var(--mots); font-style: italic; font-size: 56px; line-height: 1; color: var(--clair); }
+.test .theme p { color: var(--texte-2-sombre); }
+.test .theme .titre-3 { color: var(--blanc); }
+.question-test { background: var(--blanc); border: 1px solid var(--bord); border-radius: 16px; padding: 26px 30px; margin-bottom: 16px; }
+.question-test legend { font-family: var(--titres); font-weight: 600; font-size: 18px; line-height: 1.4; padding: 0; margin-bottom: 16px; }
+.question-test fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; }
+.question-test label { display: flex; gap: 14px; align-items: center; min-height: 48px; padding: 10px 16px; border: 1.5px solid var(--bord); border-radius: 10px; cursor: pointer; font-size: 16px; }
+.question-test input { width: 20px; height: 20px; margin: 0; flex-shrink: 0; accent-color: var(--canard); }
+.question-test label:has(input:checked) { border-color: var(--canard); background: var(--tres-clair); font-weight: 500; }
+.btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; }
+.resultat { margin-top: 0; text-align: center; padding: 44px 34px; }
+.resultat .titre-3 { color: var(--blanc); }
+.resultat .score { font-family: var(--mots); font-style: italic; font-size: 64px; line-height: 1.1; color: var(--clair); margin: 10px 0; }
+.resultat .niveau { font-family: var(--titres); font-weight: 600; font-size: 22px; color: var(--blanc); margin-bottom: 10px; }
+.resultat p:last-child { max-width: 640px; margin: 0 auto; }
+.detail-test .note-sur { font-family: var(--mots); font-style: italic; font-size: 34px; line-height: 1; color: var(--canard); margin-bottom: 12px; }
+.detail-test .piste { height: 6px; border-radius: 999px; background: var(--bord); overflow: hidden; margin-bottom: 14px; }
+.detail-test .piste span { display: block; height: 100%; background: var(--canard); border-radius: 999px; }
+@media (max-width: 640px) { .test .theme, .question-test { padding: 22px 20px; } }

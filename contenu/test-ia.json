@@ -1,0 +1,452 @@
+[
+ {
+  "num": "01",
+  "titre": "Organisation",
+  "desc": "Vos process sont-ils visibles et reproductibles ?",
+  "questions": [
+   {
+    "text": "Vos procédures quotidiennes sont-elles écrites quelque part ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, tout est dans ma tête"
+     },
+     {
+      "score": 1,
+      "text": "Quelques notes éparses, pas organisées"
+     },
+     {
+      "score": 3,
+      "text": "Des documents existent mais pas à jour"
+     },
+     {
+      "score": 4,
+      "text": "Oui, accessibles et à jour"
+     }
+    ]
+   },
+   {
+    "text": "Un remplaçant pourrait-il tenir votre activité 1 semaine sans vous ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Impossible, tout dépend de moi"
+     },
+     {
+      "score": 1,
+      "text": "Avec beaucoup de coups de fil"
+     },
+     {
+      "score": 3,
+      "text": "Partiellement, avec des lacunes"
+     },
+     {
+      "score": 4,
+      "text": "Oui, les bases sont documentées"
+     }
+    ]
+   },
+   {
+    "text": "Comment gérez-vous vos priorités chaque matin ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Je gère au fil de l'eau, sans méthode"
+     },
+     {
+      "score": 1,
+      "text": "Une liste mentale ou sur papier"
+     },
+     {
+      "score": 3,
+      "text": "Un outil mais pas toujours suivi"
+     },
+     {
+      "score": 4,
+      "text": "Un système clair et régulier"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Vos process reposent sur votre mémoire. C'est le 1er frein à l'IA.",
+   "Bonne base, quelques ajustements suffisent avant de déployer.",
+   "Vous êtes bien organisé(e). L'IA peut s'appuyer sur vos bases."
+  ]
+ },
+ {
+  "num": "02",
+  "titre": "Communication",
+  "desc": "Combien de temps passez-vous à rédiger chaque semaine ?",
+  "questions": [
+   {
+    "text": "Combien d'heures par semaine passez-vous à rédiger (emails, posts, devis) ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Plus de 8h — c'est énorme"
+     },
+     {
+      "score": 1,
+      "text": "Entre 5 et 8h"
+     },
+     {
+      "score": 3,
+      "text": "Entre 2 et 5h"
+     },
+     {
+      "score": 4,
+      "text": "Moins de 2h — j'ai optimisé"
+     }
+    ]
+   },
+   {
+    "text": "Avez-vous des modèles de textes réutilisables (emails types, réponses fréquentes) ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, je retape tout à chaque fois"
+     },
+     {
+      "score": 1,
+      "text": "Quelques copies d'anciens emails"
+     },
+     {
+      "score": 3,
+      "text": "Des modèles existent mais pas formalisés"
+     },
+     {
+      "score": 4,
+      "text": "Oui, des templates utilisés régulièrement"
+     }
+    ]
+   },
+   {
+    "text": "Publiez-vous du contenu (réseaux, blog, newsletter) pour votre activité ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, je n'ai pas le temps"
+     },
+     {
+      "score": 1,
+      "text": "Rarement, par à-coups"
+     },
+     {
+      "score": 3,
+      "text": "Régulièrement mais c'est difficile"
+     },
+     {
+      "score": 4,
+      "text": "Oui, j'ai un rythme établi"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Votre temps de communication est un vrai gouffre. L'IA peut diviser ce temps par 3.",
+   "Quelques outils bien choisis vous feraient gagner plusieurs heures par semaine.",
+   "Vous avez de bonnes habitudes. L'IA peut optimiser encore davantage."
+  ]
+ },
+ {
+  "num": "03",
+  "titre": "Relation client",
+  "desc": "Comment gérez-vous vos relances et votre suivi ?",
+  "questions": [
+   {
+    "text": "Comment gérez-vous les relances de devis non signés ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Je n'en fais pas ou très rarement"
+     },
+     {
+      "score": 1,
+      "text": "Je relance quand j'y pense"
+     },
+     {
+      "score": 3,
+      "text": "Un suivi manuel sur tableur"
+     },
+     {
+      "score": 4,
+      "text": "Un processus automatisé ou structuré"
+     }
+    ]
+   },
+   {
+    "text": "Savez-vous quels clients n'ont pas commandé depuis plus de 3 mois ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, aucune visibilité"
+     },
+     {
+      "score": 1,
+      "text": "Approximativement, de mémoire"
+     },
+     {
+      "score": 3,
+      "text": "Avec effort en consultant mes fichiers"
+     },
+     {
+      "score": 4,
+      "text": "Oui, j'ai un suivi client structuré"
+     }
+    ]
+   },
+   {
+    "text": "Comment traitez-vous les questions et demandes récurrentes ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Je réponds à chaque fois from scratch"
+     },
+     {
+      "score": 1,
+      "text": "Je recycle parfois des réponses passées"
+     },
+     {
+      "score": 3,
+      "text": "J'ai quelques réponses types"
+     },
+     {
+      "score": 4,
+      "text": "J'ai une base de réponses bien organisée"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Des clients vous échappent faute de suivi. C'est le cas d'usage IA le plus rapide à mettre en place.",
+   "Un système de suivi plus structuré multiplierait vos conversions facilement.",
+   "Votre relation client est solide. L'IA peut la rendre encore plus proactive."
+  ]
+ },
+ {
+  "num": "04",
+  "titre": "Administratif",
+  "desc": "Devis, factures, emails répétitifs — combien de temps perdu ?",
+  "questions": [
+   {
+    "text": "Combien de temps vous prend la création d'un devis ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Plus de 45 min — c'est trop long"
+     },
+     {
+      "score": 1,
+      "text": "Entre 20 et 45 min"
+     },
+     {
+      "score": 3,
+      "text": "Entre 10 et 20 min"
+     },
+     {
+      "score": 4,
+      "text": "Moins de 10 min avec mes modèles"
+     }
+    ]
+   },
+   {
+    "text": "Vos factures et devis sont-ils générés depuis un logiciel ou modèle structuré ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Je les tape entièrement à la main"
+     },
+     {
+      "score": 1,
+      "text": "Un modèle Word ou Excel basique"
+     },
+     {
+      "score": 3,
+      "text": "Un logiciel mais pas optimal"
+     },
+     {
+      "score": 4,
+      "text": "Un logiciel avec modèles automatiques"
+     }
+    ]
+   },
+   {
+    "text": "Combien de temps passez-vous sur des tâches répétitives (pointage, saisie, transfert) ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Plus de 5h par semaine"
+     },
+     {
+      "score": 1,
+      "text": "Entre 3 et 5h"
+     },
+     {
+      "score": 3,
+      "text": "Entre 1 et 3h"
+     },
+     {
+      "score": 4,
+      "text": "Moins d'1h — j'ai automatisé"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Vous perdez plusieurs heures par semaine sur des tâches répétitives. Priorité absolue à automatiser.",
+   "Des automatisations simples vous libéreraient plusieurs heures chaque semaine.",
+   "Vous êtes efficace administrativement. L'IA peut affiner encore davantage."
+  ]
+ },
+ {
+  "num": "05",
+  "titre": "Données",
+  "desc": "Mesurez-vous quelque chose dans votre activité ?",
+  "questions": [
+   {
+    "text": "Connaissez-vous votre taux de transformation devis/commandes ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, aucune idée"
+     },
+     {
+      "score": 1,
+      "text": "Approximativement"
+     },
+     {
+      "score": 3,
+      "text": "Oui, je le calcule manuellement"
+     },
+     {
+      "score": 4,
+      "text": "Oui, c'est dans un tableau de bord"
+     }
+    ]
+   },
+   {
+    "text": "Vos données clients (coordonnées, historique) sont-elles centralisées ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, dispersées partout"
+     },
+     {
+      "score": 1,
+      "text": "Dans des fichiers Excel éparpillés"
+     },
+     {
+      "score": 3,
+      "text": "Dans un fichier centralisé"
+     },
+     {
+      "score": 4,
+      "text": "Dans un CRM ou outil dédié"
+     }
+    ]
+   },
+   {
+    "text": "Analysez-vous vos résultats (CA, leads, retours clients) chaque mois ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, jamais systématiquement"
+     },
+     {
+      "score": 1,
+      "text": "En fin d'année pour la compta seulement"
+     },
+     {
+      "score": 3,
+      "text": "Parfois, selon les périodes"
+     },
+     {
+      "score": 4,
+      "text": "Oui, un bilan mensuel régulier"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Sans données structurées, l'IA ne peut rien faire de pertinent. C'est la brique à poser en premier.",
+   "Vos données existent mais sont sous-exploitées. Un peu d'organisation ouvre beaucoup de portes.",
+   "Vous avez la matière pour aller loin avec l'IA. Excellent point de départ."
+  ]
+ },
+ {
+  "num": "06",
+  "titre": "Disponibilité",
+  "desc": "Avez-vous la bande passante pour changer quelque chose ?",
+  "questions": [
+   {
+    "text": "Pouvez-vous dédier 1h par semaine à l'apprentissage d'un nouvel outil ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, je suis complètement débordé(e)"
+     },
+     {
+      "score": 1,
+      "text": "Peut-être 30 min, avec difficulté"
+     },
+     {
+      "score": 3,
+      "text": "Oui, si c'est planifié"
+     },
+     {
+      "score": 4,
+      "text": "Oui, c'est déjà dans mon agenda"
+     }
+    ]
+   },
+   {
+    "text": "Avez-vous une personne de confiance pour tester de nouveaux outils avec vous ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "Non, je suis seul(e)"
+     },
+     {
+      "score": 1,
+      "text": "Pas vraiment, je teste seul(e)"
+     },
+     {
+      "score": 3,
+      "text": "Un collaborateur disponible ponctuellement"
+     },
+     {
+      "score": 4,
+      "text": "Oui, une équipe ou associé(e) impliqué(e)"
+     }
+    ]
+   },
+   {
+    "text": "Quel est votre rapport à l'expérimentation dans votre activité ?",
+    "options": [
+     {
+      "score": 0,
+      "text": "J'évite de changer ce qui fonctionne"
+     },
+     {
+      "score": 1,
+      "text": "Je teste rarement, par manque de temps"
+     },
+     {
+      "score": 3,
+      "text": "J'aime tester mais j'abandonne vite"
+     },
+     {
+      "score": 4,
+      "text": "Je teste régulièrement et je mesure"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Pas de temps = pas d'adoption. Il faut sécuriser une plage test avant tout déploiement.",
+   "Vous avez les conditions pour démarrer avec un accompagnement structuré.",
+   "Vous pouvez commencer maintenant et avancer rapidement."
+  ]
+ }
+]

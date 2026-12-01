@@ -129,6 +129,7 @@ def pied():
 <div class="droite">
 <a class="label-fn" href="{FRANCE_NUM}" target="_blank" rel="noopener"><span class="ecrin">{logo_france_num()}</span><span class="nom">Activatrice France Num</span></a>
 <nav aria-label="Liens du pied de page"><ul>
+<li><a href="/test-ia/">Test gratuit</a></li>
 <li><a href="/mentions-legales/">Mentions légales</a></li>
 <li><a href="/cgv/">CGV</a></li>
 <li><a href="/confidentialite/">Confidentialité</a></li>
@@ -224,7 +225,7 @@ PAGES_SITEMAP = []
 
 
 def page(chemin, titre, description, corps, *, ld=(), og_image="logo/partage-mia-intelligence.jpg",
-         indexable=True, priorite="0.8", maj=DATE_SITE, abonnement=False, precharge=""):
+         indexable=True, priorite="0.8", maj=DATE_SITE, abonnement=False, precharge="", scripts=""):
     """Assemble et écrit une page. `chemin` : '' pour l'accueil, 'contact/' pour /contact/."""
     url = f"{SITE}/{chemin}"
     robots = "" if indexable else '\n<meta name="robots" content="noindex, follow">'
@@ -263,7 +264,7 @@ def page(chemin, titre, description, corps, *, ld=(), og_image="logo/partage-mia
 {pied()}
 {fenetre_abonnement() if abonnement else ""}
 <script src="/assets/js/reglages.js" defer></script>
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js" defer></script>{scripts}
 </body>
 </html>
 """
@@ -408,6 +409,9 @@ def pages_capsules(capsules):
             nav.append(f'<a href="{s["url"]}"><span>Capsule suivante →</span><strong>{s["titre_complet"]}</strong></a>')
         else:
             nav.append('<a href="/capsule-ia/"><span>Toutes les capsules</span><strong>La Capsule IA</strong></a>')
+        illustration = ""
+        if c.get("image"):
+            illustration = '<figure class="illustration">' + image(c["image"], c["image_alt"], 1200, c["image_hauteur"], lazy=False) + "</figure>"
         titre_h1 = c["titre"] + (f' {kw(c["mot_cle"])}' if c["mot_cle"] else "")
         corps = f"""<section class="hero hero-page hero-simple">
 <div class="contenu">
@@ -421,6 +425,7 @@ def pages_capsules(capsules):
 </div>
 </section>
 <article class="article">
+{illustration}
 {fragment}
 <div class="encadre-final">
 {mascotte("renard", 100)}
@@ -448,7 +453,8 @@ def pages_capsules(capsules):
             ld.append(jsonld_faq(questions))
         maj = c["date_mise_a_jour"] if len(c["date_mise_a_jour"]) == 10 else c["date_mise_a_jour"] + "-01"
         page(c["url"].strip("/") + "/", f"{c['titre_complet']} | La Capsule IA, MIA Intelligence",
-             c["description"], corps, ld=ld, priorite="0.7", maj=maj)
+             c["description"], corps, ld=ld, priorite="0.7", maj=maj,
+             og_image=(c["image"] + ".jpg") if c.get("image") else "logo/partage-mia-intelligence.jpg")
 
 
 # ------------------------------------------------------------------- accueil
@@ -608,6 +614,7 @@ def page_accueil(capsules):
 <div class="cote"><p class="prix-abonnement">120 € par mois</p>{bouton_abonnement()}</div>
 </div>
 <p class="mention">{TVA}</p>
+<p style="margin-top:20px"><a class="lien-fleche" href="/test-ia/">Faire le test gratuit : mon entreprise est-elle prête pour l'IA ? →</a></p>
 </div>
 </section>
 {episodes}
@@ -713,6 +720,7 @@ def page_audit():
 <p class="petit">Un acompte est demandé à la réservation de l'audit.</p></div>
 </div>
 <p class="mention">{TVA} Présentiel, ou visio si vous préférez.</p>
+<p style="margin-top:20px"><a class="lien-fleche" href="/test-ia/">Faire le test gratuit : mon entreprise est-elle prête pour l'IA ? →</a></p>
 </div>
 </section>
 
@@ -1056,6 +1064,75 @@ def page_contact():
          corps, priorite="0.8")
 
 
+# ---------------------------------------------------------------- test gratuit
+def page_test():
+    dims = json.loads((RACINE / "contenu" / "test-ia.json").read_text(encoding="utf-8"))
+    donnees = json.dumps(dims, ensure_ascii=False).replace("</", "<\\/")
+    donnees = typo_texte(donnees)
+    corps = hero_page("Test gratuit", f"Mon entreprise est-elle {kw('prête pour l\'IA ?')}",
+                      "Un test en 18 questions pour savoir où vous en êtes vraiment, et ce que vous pouvez faire concrètement dès maintenant.",
+                      mascottes=("chouette",))
+    corps += f"""
+<section class="section" id="test-ia" data-test>
+<div class="contenu test">
+<div data-ecran="intro">
+<ul class="etiquettes"><li>5 minutes</li><li>18 questions</li><li>Score personnalisé</li><li>Sans inscription</li></ul>
+<p style="margin:28px 0 40px"><button class="btn btn-plein" type="button" data-action="demarrer">Démarrer le test</button></p>
+<ul class="chiffres">
+<li><span class="nombre">58 %</span><span class="legende">des dirigeants pensent que l'IA est une question de survie à 3 ans</span><span class="source">Bpifrance Le Lab, juin 2025</span></li>
+<li><span class="nombre">2 sur 3</span><span class="legende">ne savent pas par où commencer dans leur propre entreprise</span><span class="source">Bpifrance Le Lab, 2025</span></li>
+<li><span class="nombre">5 %</span><span class="legende">seulement utilisent l'IA pour automatiser de vraies tâches quotidiennes</span><span class="source">Baromètre France Num, 2025</span></li>
+</ul>
+</div>
+<div data-ecran="questions" hidden>
+<div class="progression"><p><span data-role="etape"></span><span data-role="compte"></span></p><div class="piste"><div class="avance" data-role="avance"></div></div></div>
+<div class="theme"><p class="numero" data-role="numero"></p><div><h2 class="titre-3" data-role="theme" tabindex="-1"></h2><p data-role="description"></p></div></div>
+<div data-role="questions"></div>
+<div class="groupe-btn" style="justify-content:space-between;margin-top:28px">
+<button class="btn btn-discret" type="button" data-action="retour">Retour</button>
+<button class="btn btn-plein" type="button" data-action="suite" data-suite="Suite" data-fin="Voir mon résultat">Suite</button>
+</div>
+</div>
+<div data-ecran="resultat" hidden>
+<div class="encadre-nuit resultat">
+<h2 class="titre-3" tabindex="-1" data-role="titre-resultat">Votre résultat</h2>
+<p class="score"><span data-role="score">0</span> sur 72</p>
+<p class="niveau" data-role="niveau"></p>
+<p data-role="commentaire"></p>
+</div>
+<h3 class="titre-3" style="margin:40px 0 20px">Détail par dimension</h3>
+<div class="grille g-3" data-role="details"></div>
+<div class="encadre-final" style="margin-top:40px">
+{mascotte("renard", 100)}
+<div class="texte">
+<h2>Transformez ce test {kw("en plan d'action.")}</h2>
+<p>En 30 minutes, nous relisons vos résultats avec vous et repérons les deux ou trois actions à fort impact pour votre entreprise. C'est gratuit. Ce test n'est pas une analyse : le compte rendu complet de votre activité, c'est l'Audit IA Business, à partir de 350 €.</p>
+<div class="groupe-btn">
+{rdv("Réserver mon appel de 30 minutes", origine="Test gratuit")}
+<a class="btn btn-contour" href="/audit-ia-pme/">Découvrir l'audit</a>
+</div>
+</div>
+</div>
+<p style="margin-top:24px"><button class="btn btn-discret" type="button" data-action="recommencer">Recommencer le test</button></p>
+</div>
+<script type="application/json" id="donnees-test">{donnees}</script>
+<script type="application/json" id="niveaux-test">{typo_texte(json.dumps(NIVEAUX_TEST, ensure_ascii=False))}</script>
+<noscript><p>Ce test a besoin de JavaScript pour fonctionner.</p></noscript>
+</div>
+</section>"""
+    page("test-ia/", "Mon entreprise est-elle prête pour l'IA ? Test gratuit en 18 questions | MIA Intelligence",
+         "Test gratuit en 18 questions et 5 minutes, sans inscription : découvrez si votre entreprise est prête pour l'IA et par où commencer.",
+         corps, priorite="0.7", scripts='\n<script src="/assets/js/test-ia.js" defer></script>')
+
+
+NIVEAUX_TEST = [
+    [24, "Pas encore prêt(e)", "L'IA serait contre-productive dans votre situation actuelle. Commençons par structurer vos bases : c'est ce qui fera vraiment la différence."],
+    [44, "En bonne voie", "Vous avez les fondations. 2 ou 3 dimensions clés à renforcer, et vous pouvez déployer vos premiers outils avec un vrai retour sur investissement."],
+    [60, "Prêt(e) à démarrer", "Votre entreprise est bien positionnée. Un accompagnement ciblé suffit pour lancer les premiers cas d'usage et mesurer les gains concrets."],
+    [72, "Prêt(e) à accélérer", "Vous pouvez déployer l'IA sur plusieurs axes simultanément. Le potentiel de gain dans votre entreprise est immédiat et mesurable."],
+]
+
+
 # -------------------------------------------------------------- pages légales
 def pages_legales():
     for chemin, fichier, titre, desc in [
@@ -1095,8 +1172,8 @@ def pages_legales():
 # -------------------------------------------------------------- redirections
 REDIRECTIONS = {
     "je-comprends.html": "/audit-ia-pme/",
-    "audit.html": "/audit-ia-pme/",
-    "diagnostic.html": "/audit-ia-pme/",
+    "audit.html": "/test-ia/",
+    "diagnostic.html": "/test-ia/",
     "j-automatise.html": "/automatisation-applications-metier/",
     "comment-ca-fonctionne.html": "/automatisation-applications-metier/",
     "je-maitrise.html": "/formation-ia-entreprise/",
@@ -1207,6 +1284,7 @@ def main():
     page_equipe()
     pages_capsules(capsules)
     page_contact()
+    page_test()
     pages_legales()
     table = redirections(capsules)
     fichiers_referencement(capsules)
