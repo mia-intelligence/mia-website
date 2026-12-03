@@ -538,7 +538,7 @@ def page_accueil(capsules):
 <div class="hero-voile"></div>
 <div class="contenu">
 <div class="bloc">
-<h1 class="surtitre">Transformation digitale et IA pour les PME de Provence</h1>
+<h1 class="surtitre">Consultante IA dans le Var, au service des TPE et PME de Provence</h1>
 <p class="hero-titre">MIA relie vos outils.<br>Vous gardez {kw("la main.")}</p>
 <p class="hero-texte">Nous créons vos applications, automatisons vos tâches et adaptons l'intelligence artificielle à votre métier, sans tout remplacer.</p>
 <div class="groupe-btn">
@@ -653,7 +653,7 @@ def page_accueil(capsules):
 </div>
 </section>
 {bloc_zone()}"""
-    page("", "Transformation digitale et IA pour PME · Var, Aix, Marseille | MIA Intelligence",
+    page("", "Consultante IA dans le Var : accompagnement TPE et PME | MIA",
          "Nous relions vos outils, créons vos applications métier et formons vos équipes à l'IA. PME et TPE du Var et de Provence. Audit dès 350 €.",
          corps, priorite="1.0", abonnement=True,
          precharge='\n<link rel="preload" as="image" href="/assets/video/hero-poster.webp" type="image/webp">')
@@ -967,7 +967,7 @@ def page_equipe():
         ("Ressources humaines", "Pour accompagner vos équipes quand leurs outils changent."),
     ]
     cartes = "".join(f'<div class="carte"><h3 class="expertise">{t}</h3><p>{d}</p></div>' for t, d in expertises)
-    corps = hero_page("Qui sommes-nous ?", f"Une équipe d'experts {kw('mobilisée pour vous.')}",
+    corps = hero_page("Laëtitia Coloré et l'équipe MIA Intelligence", f"Une équipe d'experts {kw('mobilisée pour vous.')}",
                       "MIA Intelligence aide les PME et les TPE de Provence à faire entrer leur entreprise dans l'ère de l'IA, sans tout remplacer. Notre conviction : l'IA est un outil au service de votre développement, jamais une fin en soi.")
     corps += f"""
 <section class="section">
@@ -1005,7 +1005,7 @@ def page_equipe():
 <a class="btn btn-plein" href="/contact/">Nous écrire</a>
 </div>
 </section>"""
-    page("qui-sommes-nous/", "Qui sommes-nous ? Agence de transformation digitale et IA en Provence | MIA Intelligence",
+    page("qui-sommes-nous/", "Laëtitia Coloré et l'équipe MIA · Agence IA dans le Var",
          "MIA Intelligence aide les PME et les TPE de Provence à faire entrer leur entreprise dans l'ère de l'IA, sans tout remplacer. Une équipe d'experts mobilisée pour vous.",
          corps, og_image="photos/equipe-table-de-travail.jpg")
 
