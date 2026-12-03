@@ -654,7 +654,7 @@ def page_accueil(capsules):
 </section>
 {bloc_zone()}"""
     page("", "Consultante IA dans le Var : accompagnement TPE et PME | MIA",
-         "Nous relions vos outils, créons vos applications métier et formons vos équipes à l'IA. PME et TPE du Var et de Provence. Audit dès 350 €.",
+         "Laëtitia Coloré, consultante IA dans le Var, accompagne les TPE et PME : audit, automatisation, applications métier et formation. Audit dès 350 €.",
          corps, priorite="1.0", abonnement=True,
          precharge='\n<link rel="preload" as="image" href="/assets/video/hero-poster.webp" type="image/webp">')
 
@@ -1006,7 +1006,7 @@ def page_equipe():
 </div>
 </section>"""
     page("qui-sommes-nous/", "Laëtitia Coloré et l'équipe MIA · Agence IA dans le Var",
-         "MIA Intelligence aide les PME et les TPE de Provence à faire entrer leur entreprise dans l'ère de l'IA, sans tout remplacer. Une équipe d'experts mobilisée pour vous.",
+         "Laëtitia Coloré, fondatrice de MIA Intelligence et Activatrice France Num, et son équipe accompagnent les TPE et PME du Var et de Provence pour adopter l'IA.",
          corps, og_image="photos/equipe-table-de-travail.jpg")
 
 
