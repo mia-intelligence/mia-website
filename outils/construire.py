@@ -841,7 +841,8 @@ FAQ_FORMATION = [
     ("Mes formations peuvent-elles être financées ?", "Oui. Nos formations sont finançables par votre OPCO via nos organismes partenaires certifiés Qualiopi."),
     ("Faut-il un niveau particulier ?", "Non. Pour le parcours en groupe, un test d'entrée valide votre niveau, et vous commencez là où vous en êtes."),
     ("Combien de personnes par session ?", "De 6 à 12 participants pour les formations en groupe. En dessous de 6 inscrits, la session est reportée."),
-    ("Où ont lieu les formations ?", "Chez vous ou en visio, aux mêmes conditions."),
+    ("Proposez-vous des formations IA dans le Var ?", "Oui. MIA Intelligence est basée à Saint-Maximin-la-Sainte-Baume et forme les dirigeants et les équipes des TPE et PME du Var, en présentiel dans vos locaux ou en visio."),
+    ("Où ont lieu les formations ?", "Dans vos locaux, partout dans le Var : Saint-Maximin-la-Sainte-Baume, Brignoles, Draguignan, Fréjus, Toulon. Nous nous déplaçons aussi à Aix-en-Provence, Aubagne et Marseille. Partout ailleurs, la formation se fait en visio, aux mêmes conditions."),
     ("Peut-on arrêter « Mon IA, ma boîte » ?", "L'engagement est de 12 mois. Vous pouvez résilier à l'échéance avec un préavis d'un mois ; sans résiliation, l'accompagnement est reconduit pour 12 mois."),
 ]
 
@@ -950,6 +951,7 @@ def page_formation():
 {bloc_faq(FAQ_FORMATION)}
 </div>
 </section>
+{bloc_zone(avec_carte=False)}
 {appel_final(f"Envie de faire monter vos équipes en compétences ? {kw('Parlons-en.')}")}"""
     page("formation-ia-entreprise/", "Formation IA pour entreprises · Var et Provence | MIA Intelligence",
          "Formations à l'IA et aux outils digitaux pour dirigeants et équipes, en présentiel ou en visio. Financement OPCO possible. Accompagnement « Mon IA, ma boîte ».",
