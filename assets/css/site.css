@@ -536,3 +536,13 @@ figcaption { font-size: 14px; color: var(--texte-2); margin-top: 12px; }
 .recap label { color: var(--blanc); }
 .recap .champ-case { color: var(--texte-2-sombre); }
 #recap-message { font-weight: 500; color: var(--clair); }
+
+/* ---------- Calendrier de l'Avent (accueil) ---------- */
+.shorts-avent { max-width: 900px; margin: 0 auto; }
+.short-avent { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 16px; overflow: hidden; background: var(--nuit); cursor: pointer; }
+.short-avent img, .short-avent iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.short-avent .lecture { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(26, 37, 64, .85); box-shadow: 0 0 0 3px var(--clair); transition: transform .2s ease; }
+.short-avent .lecture::after { content: ""; position: absolute; left: 26px; top: 20px; border-style: solid; border-width: 12px 0 12px 19px; border-color: transparent transparent transparent var(--blanc); }
+.short-avent:hover .lecture, .short-avent:focus-visible .lecture { transform: scale(1.08); }
+.avent-bouton { margin-top: 32px; text-align: center; }
+@media (max-width: 960px) { .shorts-avent { max-width: 360px; } }
