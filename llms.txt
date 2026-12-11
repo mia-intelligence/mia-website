@@ -2,6 +2,13 @@
 
 > MIA Intelligence aide les PME et TPE de Provence à relier leurs outils, automatiser leurs tâches et former leurs équipes à l’IA. Saint-Maximin-la-Sainte-Baume, Var, France.
 
+## Pour commencer
+
+Tout commence par un appel découverte gratuit de 30 minutes, sans engagement, au téléphone ou en visio.
+
+- Réserver l’appel : https://calendar.app.google/S4BXzZDGD834A9uy6
+- Page contact : https://mia-intelligence.com/contact/
+
 ## Qui
 
 - MIA Intelligence est le nom commercial de Laëtitia Coloré, entreprise individuelle.
@@ -50,3 +57,19 @@ Chaque mois, nous trions ce qui change vraiment pour votre entreprise.
 - [Capsule n° 3 — Claude, c’est quoi vraiment ? Le guide honnête pour les TPE](https://mia-intelligence.com/capsule-ia/claude-c-est-quoi-vraiment/) (Mai 2026)
 - [Capsule n° 2 — La guerre est finie. Maintenant, laquelle travaille pour vous ?](https://mia-intelligence.com/capsule-ia/la-guerre-des-ia-est-finie/) (Mars 2026)
 - [Capsule n° 1 — Deux mois. Une accélération sans précédent.](https://mia-intelligence.com/capsule-ia/deux-mois-une-acceleration-sans-precedent/) (Janvier-février 2026)
+
+## Pages utiles
+
+- [Accueil](https://mia-intelligence.com/)
+- [Audit IA Business](https://mia-intelligence.com/audit-ia-pme/)
+- [Automatisation et applications métier](https://mia-intelligence.com/automatisation-applications-metier/)
+- [Formations IA](https://mia-intelligence.com/formation-ia-entreprise/)
+- [Mon IA, ma boîte](https://mia-intelligence.com/mon-ia-ma-boite/)
+- [Qui sommes-nous](https://mia-intelligence.com/qui-sommes-nous/)
+- [Contact et appel découverte](https://mia-intelligence.com/contact/)
+
+## Optionnel
+
+- [Test IA](https://mia-intelligence.com/test-ia/)
+- [Conditions générales de vente](https://mia-intelligence.com/cgv/)
+- [Mentions légales](https://mia-intelligence.com/mentions-legales/)
