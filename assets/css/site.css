@@ -546,3 +546,8 @@ figcaption { font-size: 14px; color: var(--texte-2); margin-top: 12px; }
 .short-avent:hover .lecture, .short-avent:focus-visible .lecture { transform: scale(1.08); }
 .avent-bouton { margin-top: 32px; text-align: center; }
 @media (max-width: 960px) { .shorts-avent { max-width: 360px; } }
+
+/* ---------- Pages « question de client » ---------- */
+.video-question { display: grid; grid-template-columns: 240px 1fr; gap: 32px; align-items: center; }
+.video-question .mention { margin-top: 16px; }
+@media (max-width: 640px) { .video-question { grid-template-columns: 1fr; } .video-question .short-avent { max-width: 280px; margin: 0 auto; } }

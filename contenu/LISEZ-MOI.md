@@ -12,6 +12,15 @@ Les pages du site sont générées par `outils/construire.py`. Ne modifiez pas l
 2. Ajouter une entrée à la fin de `contenu/capsules.json` (numéro, adresse, titre, mot-clé en italique, mois, dates, description).
 3. Lancer `python3 outils/construire.py`. La capsule apparaît sur `/capsule-ia/`, sur l'accueil (les trois dernières) et dans `sitemap.xml`.
 
+## Ajouter une page « question de client »
+
+1. Créer `contenu/questions/<adresse>.html` avec le corps de la page (mêmes blocs que pour une capsule). La ligne `<!-- VIDEO -->` indique où placer la vidéo.
+2. Ajouter une entrée dans `contenu/questions.json`. Tant que `video_youtube` (identifiant de la vidéo) est vide, le bloc vidéo n'apparaît pas.
+3. Lancer `python3 outils/questions.py`. Seules les pages `/questions/` et `sitemap.xml` sont modifiés.
+4. Ajouter le lien de la page dans `llms.txt`.
+
+Attention : depuis décembre 2026, plusieurs mises à jour (titres, données structurées, calendrier de l'Avent, `llms.txt`) ont été faites directement dans les pages. Lancer `outils/construire.py` les effacerait : reporter d'abord ces changements dans le script.
+
 ## Réglages à compléter
 
 - Lien de paiement Stripe et adresse du formulaire : `assets/js/reglages.js`.

@@ -771,6 +771,7 @@ def page_automatisation():
 <h2 class="titre">Des journées pleines, {kw("mais pas de votre métier.")}</h2>
 </div>
 {constats(["Vous relancez vos clients un par un, à la main.", "Vos devis et factures passent d'un logiciel à l'autre.", "Vous publiez sur les réseaux quand vous avez le temps.", "Vos chiffres arrivent trop tard pour décider."])}
+<p style="margin-top:24px"><a class="lien-fleche" href="/questions/relancer-ses-devis/">Comment relancer vos devis sans y passer vos soirées ? →</a></p>
 </div>
 </section>
 
