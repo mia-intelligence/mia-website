@@ -35,7 +35,7 @@ def bloc_video(q):
     return f"""<div class="video-question">
 <button type="button" class="short-avent" data-video="{q["video_youtube"]}" aria-label="Lire la vidéo {titre}"><img src="/assets/{q["video_image"]}.webp" alt="{titre}" width="540" height="960" loading="lazy" decoding="async"><span class="lecture" aria-hidden="true"></span></button>
 <div>
-<p class="surtitre">En vidéo, 50 secondes</p>
+<p class="surtitre">En vidéo, moins d'une minute</p>
 <h2>Et si on ne les oubliait plus ?</h2>
 <p>{q["video_texte"]}</p>
 <p class="mention">Scénario fictif, pour illustrer ce que l'on fait. Vidéo créée avec l'IA.</p>
